@@ -1,0 +1,1 @@
+{"description":"Chợ Nổi Bình An — a point-and-click adventure at a Vietnamese floating market. Entry for make.fun's best point-and-click game bounty.","license":"MIT","name":"floating-market","scripts":{"dossier":"mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts","shots":"node scripts/shots.mjs","start":"node serve.ts"},"type":"module","version":"1.0.0"}
