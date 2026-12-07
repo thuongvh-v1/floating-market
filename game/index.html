@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chợ Nổi Bình An — a point and click adventure</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='18' r='12' fill='%23ff9f1c'/%3E%3Cpath d='M16 8 q2 -5 6 -6' stroke='%233e7d32' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <div id="stage-wrap">
+    <div id="stage"></div>
+    <div id="tooltip" hidden></div>
+    <div id="hint-bar">
+      <span class="hint-key">Click</span> khám phá &nbsp;·&nbsp;
+      <span class="hint-key">1–4</span> chọn đồ &nbsp;·&nbsp;
+      <span class="hint-key">Esc</span> quay lại &nbsp;·&nbsp;
+      <span class="hint-key">H</span> gợi ý &nbsp;·&nbsp;
+      <span class="hint-key">M</span> tiếng
+    </div>
+    <button id="mute-btn" title="Bật / tắt tiếng (M)">♪</button>
+  </div>
+  <div id="dialogue" hidden>
+    <div id="speaker"></div>
+    <div id="line"></div>
+    <div id="next-hint">▼ click để tiếp tục</div>
+  </div>
+  <div id="inventory">
+    <div id="inv-label">Túi đồ</div>
+    <div id="inv-slots"></div>
+    <div id="inv-hint">Chọn một món đồ rồi click vào chỗ cần dùng</div>
+  </div>
+  <div id="title-screen">
+    <div class="title-card">
+      <div class="title-kicker">MỘT CHUYẾN ĐI CHỢ NỔI</div>
+      <h1>Chợ Nổi<br>Bình An</h1>
+      <p class="title-story">Bình minh trên sông Mekong. Máy nổ của thuyền bà ngoại vừa chết
+      ngay trước giờ chợ đông — và chỉ có Mai mới cứu được buổi chợ hôm nay.</p>
+      <button id="start-btn">Bắt đầu chơi ▶</button>
+      <p class="title-note">Point and click · Chuột + bàn phím · Chơi offline</p>
+    </div>
+  </div>
+  <div id="win-screen" hidden>
+    <div class="title-card">
+      <div class="title-kicker">MÁY NỔ RỒI!</div>
+      <h1>Chợ đông rồi!</h1>
+      <p class="title-story" id="win-text">Tiếng máy nổ vang khắp bến. Bà ngoại cười tít mắt, khách kéo đến mua xoài.
+      Mai đã cứu được buổi chợ — và học được rằng một buổi sáng tốt bắt đầu bằng một con cá khô cho mèo.</p>
+      <button id="again-btn">Chơi lại ↻</button>
+    </div>
+  </div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
